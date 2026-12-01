@@ -6,6 +6,10 @@ A curated collection of 34 classic, retro, and web-ported games preserved to run
 
 Every title in this archive executes entirely client-side using WebAssembly (WASM), WebGL, and JavaScript web engines, requiring zero downloads, emulators, or browser plugins.
 
+## Deploy on Vercel
+
+Import the repository from GitHub with **Root Directory** set to `./` and **Application Preset** set to **Other**. Vercel serves the static files directly from the repository root. No environment variables are required.
+
 ---
 
 ## Catalog

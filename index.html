@@ -4,24 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Browser Games Directory</title>
-  <meta name="description" content="A curated directory of 34 browser-playable and WebAssembly ported classic games.">
+  <meta name="description" content="Explore 34 classic and retro games you can play in your browser without installing anything.">
 
   <!-- Open Graph / Facebook / Discord / WhatsApp -->
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Browser Games Directory">
   <meta property="og:title" content="Browser Games Directory">
-  <meta property="og:description" content="Curated archive of 34 retro and ported games playable directly in the browser via WebAssembly and web engines.">
-  <meta property="og:image" content="images/og-banner.jpg">
+  <meta property="og:description" content="Explore 34 classic and retro games you can play in your browser without installing anything.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/hexx69/webg/main/images/og-banner.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Browser Games Directory title over a collage of classic game covers.">
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Browser Games Directory">
-  <meta name="twitter:description" content="Curated archive of 34 retro and ported games playable directly in the browser via WebAssembly and web engines.">
-  <meta name="twitter:image" content="images/og-banner.jpg">
+  <meta name="twitter:description" content="Explore 34 classic and retro games you can play in your browser without installing anything.">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/hexx69/webg/main/images/og-banner.jpg">
+  <meta name="twitter:image:alt" content="Browser Games Directory title over a collage of classic game covers.">
 
   <meta name="theme-color" content="#090a0d">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f1f5f9' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2' y='6' width='20' height='12' rx='2'/%3E%3Cpath d='M6 12h4m-2-2v4m8-2h.01m3-1a1 1 0 1 1-2 0 1 1 0 0 1 2 0'/%3E%3C/svg%3E">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -713,9 +719,9 @@
 
   <div class="container">
     <header class="banner-header">
-      <div class="banner-frame">
-        <img src="images/og-banner.jpg" alt="Browser Games Directory - 34 WebAssembly and HTML5 Games" class="og-banner-img">
-      </div>
+      <h1 class="banner-frame">
+        <img src="images/og-banner.jpg" alt="Browser Games Directory" class="og-banner-img" width="1200" height="630">
+      </h1>
     </header>
 
     <section class="controls">
@@ -725,7 +731,7 @@
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
-          <input type="text" id="search-input" class="search-input" placeholder="Search by game name, genre, or domain..." autocomplete="off">
+          <input type="text" id="search-input" class="search-input" aria-label="Search games" placeholder="Search by game name, genre, or domain..." autocomplete="off">
         </div>
         <div class="view-toggles">
           <button id="view-grid-btn" class="view-btn active" title="Grid View">
@@ -750,7 +756,7 @@
     </section>
 
     <div class="results-meta">
-      <span id="results-count">Showing 34 of 34 games</span>
+      <span id="results-count" role="status">Showing 34 of 34 games</span>
       <span>Direct browser play</span>
     </div>
 
